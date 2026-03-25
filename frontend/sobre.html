@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Nós | Guedes Picolés</title>
+  <meta
+    name="description"
+    content="Conheça a história da Guedes Picolés, nossos valores e localização."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo" aria-label="Ir para a página inicial da Guedes Picolés">
+        <span class="logo-circle"></span>
+        <div class="logo-text">
+          <strong>GUEDES</strong>
+          <small>PICOLÉS</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        ☰
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html">Produtos</a>
+        <a href="sobre.html" class="active" aria-current="page">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-button cart-button-premium" onclick="toggleCart()" aria-label="Abrir sacola">
+  <span class="cart-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.5 8.75H17.5L16.62 18.28C16.52 19.34 15.63 20.15 14.57 20.15H9.43C8.37 20.15 7.48 19.34 7.38 18.28L6.5 8.75Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9.25 9V7.25C9.25 5.73 10.48 4.5 12 4.5C13.52 4.5 14.75 5.73 14.75 7.25V9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span id="cart-count">0</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Sobre Nós</h1>
+        <p>Conheça a melhor sorveteria de Brasília, segundo a nossa família</p>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="container narrow">
+        <div class="section-title reveal">
+          <h2>Nossa História</h2>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            Desde 2020, a Guedes Picolés nasceu com o propósito de levar alegria e refrescância para as famílias de Brasília, mais especificamente na região do Buritis.
+          </p>
+
+          <p>
+            Nossos picolés são feitos artesanalmente, com ingredientes cuidadosamente selecionados e receitas cheias de carinho. Cada picolé é uma experiência única de sabor e qualidade.
+          </p>
+
+          <p>
+            Escolha o melhor para o seu gosto e venha experimentar!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values-section">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Nossos Valores</h2>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card reveal">
+            <div class="benefit-icon">🧑‍🍳</div>
+            <h3>Qualidade</h3>
+            <p>Ingredientes selecionados e processos rigorosos em cada etapa.</p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="benefit-icon">🌿</div>
+            <h3>Natural</h3>
+            <p>Produtos com foco em frescor e sabor de verdade.</p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="benefit-icon">❤️</div>
+            <h3>Dedicação</h3>
+            <p>Amor e carinho em cada picolé que produzimos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location-section">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Nossa Localização</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="map-embed reveal">
+            <iframe
+              title="Mapa da Guedes Picolés"
+              src="https://www.google.com/maps?q=St.%20Res.%20Leste%20Buritis%20I%20EQ%203%2F4%20bloco%20I%20loja%2007%2C%20Bras%C3%ADlia%20DF&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="location-info">
+            <div class="location-card reveal">
+              <h4>📍 Endereço</h4>
+              <p>St. Res. Leste | Buritis I EQ 3/4 bloco I loja 07</p>
+              <p>Brasília - DF</p>
+            </div>
+
+            <div class="location-card reveal">
+              <h4>🕒 Horário de Funcionamento</h4>
+              <p>Terça a Domingo: 11h - 18h</p>
+              <p>Segunda-feira: Fechado</p>
+            </div>
+
+            <div class="location-card reveal">
+              <h4>🚚 Delivery disponível</h4>
+              <p>Entregamos pela região de Brasília. Entre em contato pelo WhatsApp para fazer seu pedido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-circle"></span>
+          <div class="logo-text">
+            <strong>GUEDES</strong>
+            <small>PICOLÉS</small>
+          </div>
+        </div>
+        <p>Os melhores sabores da cidade desde 2020</p>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <p>📞 (61) 99999-0000</p>
+        <p>🕒 Terça a Domingo, 11h–18h</p>
+        <p>📍 Buritis, Brasília - DF</p>
+      </div>
+
+      <div>
+        <h4>Redes Sociais</h4>
+        <a
+          class="social-link"
+          href="https://instagram.com/guedespicoles"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram da Guedes Picolés"
+        >
+          <span>📷</span> @guedespicoles
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-copy">
+      <p>© 2026 Guedes Picolés. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <aside class="cart-sidebar" id="cart" aria-label="Sacola de compras">
+    <div class="cart-header">
+      <h2>Sua Sacola</h2>
+      <button class="close-cart" type="button" onclick="toggleCart()" aria-label="Fechar sacola">✕</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <h3 id="cart-total">Total: R$ 0,00</h3>
+      <button class="btn btn-success btn-full" type="button" onclick="finalizar()">Finalizar Pedido</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+  <a
+    href="https://wa.me/5561999990000?text=Olá!%20Quero%20fazer%20um%20pedido."
+    class="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    💬
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
