@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guedes Picolés</title>
+  <meta
+    name="description"
+    content="Os melhores sabores da cidade. Picolés naturais, premium e atendimento rápido pelo WhatsApp."
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header" role="banner">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo" aria-label="Ir para a página inicial da Guedes Picolés">
+        <span class="logo-circle"></span>
+        <div class="logo-text">
+          <strong>GUEDES</strong>
+          <small>PICOLÉS</small>
+        </div>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html" class="active" aria-current="page">Início</a>
+        <a href="catalogo.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-button cart-button-premium" onclick="toggleCart()" aria-label="Abrir sacola">
+  <span class="cart-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.5 8.75H17.5L16.62 18.28C16.52 19.34 15.63 20.15 14.57 20.15H9.43C8.37 20.15 7.48 19.34 7.38 18.28L6.5 8.75Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9.25 9V7.25C9.25 5.73 10.48 4.5 12 4.5C13.52 4.5 14.75 5.73 14.75 7.25V9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </span>
+  <span id="cart-count">0</span>
+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-label="Destaques da Guedes Picolés">
+      <div class="hero-slide active">
+        <img src="img/hero15.png" alt="Picolés artesanais Guedes" />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="hero-kicker">Guedes Picolés</span>
+          <h1>Os melhores sabores da cidade</h1>
+          <p>Ingredientes naturais, sabores premium e uma experiência refrescante para todos os paladares.</p>
+
+          <div class="hero-buttons">
+            <a href="catalogo.html" class="btn btn-primary">Ver Catálogo</a>
+            <a
+              href="https://wa.me/5561999990000?text=Olá!%20Quero%20fazer%20um%20pedido."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-success"
+            >
+              Fazer Pedido
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <img src="img/mangaba.jpg" alt="Picolé de Mangaba" />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="hero-kicker">Sabores naturais</span>
+          <h1>Refrescância de verdade em cada mordida</h1>
+          <p>Experimente os sabores mais pedidos do nosso cardápio com qualidade e muito sabor.</p>
+
+          <div class="hero-buttons">
+            <a href="catalogo.html" class="btn btn-primary">Escolher Sabores</a>
+            <button class="btn btn-light" type="button" onclick="toggleCart()">Abrir Sacola</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <img src="img/morango-leite.jpg" alt="Picolé cremoso de morango ao leite" />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="hero-kicker">Premium</span>
+          <h1>Sabores especiais para surpreender</h1>
+          <p>Do clássico ao sofisticado, escolha seu favorito e finalize seu pedido direto no WhatsApp.</p>
+
+          <div class="hero-buttons">
+            <a href="catalogo.html" class="btn btn-primary">Ver Produtos</a>
+            <a href="sobre.html" class="btn btn-light">Conhecer a Marca</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="hero-arrow left" type="button" aria-label="Slide anterior" onclick="prevSlide()">‹</button>
+      <button class="hero-arrow right" type="button" aria-label="Próximo slide" onclick="nextSlide()">›</button>
+
+      <div class="hero-dots" aria-label="Navegação do carrossel">
+        <button class="hero-dot active" type="button" aria-label="Ir para slide 1" onclick="goToSlide(0)"></button>
+        <button class="hero-dot" type="button" aria-label="Ir para slide 2" onclick="goToSlide(1)"></button>
+        <button class="hero-dot" type="button" aria-label="Ir para slide 3" onclick="goToSlide(2)"></button>
+      </div>
+    </section>
+
+    <section class="promo-bar">
+      <div class="container">
+        <div class="promo-pill">🔥 Promoção da semana: Leve 3 picolés por R$ 10,00!</div>
+      </div>
+    </section>
+
+    <section class="section light">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Nossos Picolés Populares</h2>
+          <p>Experimente os nossos sabores mais amados</p>
+        </div>
+
+        <div class="products-grid home-grid">
+          <div class="product-card reveal" data-category="premium">
+            <span class="badge">Novo</span>
+            <img src="img/amendoin.jpg" alt="Picolé de Amendoim" />
+            <div class="product-info">
+              <div class="product-tags">
+                <span class="product-chip premium">Premium</span>
+              </div>
+              <h3>Amendoim</h3>
+              <p>Sabor tradicional, cremoso e marcante.</p>
+              <div class="product-bottom">
+                <strong>R$ 6,50</strong>
+                <button type="button" onclick="add('Amendoim', 6.5)">+ Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="premium">
+            <span class="badge">Novo</span>
+            <img src="img/mangaba.jpg" alt="Picolé de Mangaba" />
+            <div class="product-info">
+              <div class="product-tags">
+                <span class="product-chip premium">Premium</span>
+              </div>
+              <h3>Mangaba</h3>
+              <p>Fruta típica do cerrado com sabor especial.</p>
+              <div class="product-bottom">
+                <strong>R$ 8,50</strong>
+                <button type="button" onclick="add('Mangaba', 8.5)">+ Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="natural">
+            <span class="badge">Natural</span>
+            <img src="img/melancia.jpg" alt="Picolé de Melancia" />
+            <div class="product-info">
+              <div class="product-tags">
+                <span class="product-chip natural">Natural</span>
+              </div>
+              <h3>Picolé de Melancia</h3>
+              <p>Leve, refrescante e perfeito para o calor.</p>
+              <div class="product-bottom">
+                <strong>R$ 4,00</strong>
+                <button type="button" onclick="add('Picolé de Melancia', 4)">+ Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="premium">
+            <span class="badge">Mais pedido</span>
+            <img src="img/morango-leite.jpg" alt="Morango ao Leite" />
+            <div class="product-info">
+              <div class="product-tags">
+                <span class="product-chip premium">Premium</span>
+              </div>
+              <h3>Morango ao Leite</h3>
+              <p>Clássico, cremoso e irresistível.</p>
+              <div class="product-bottom">
+                <strong>R$ 6,50</strong>
+                <button type="button" onclick="add('Morango ao Leite', 6.5)">+ Pedir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center-button reveal">
+          <a href="catalogo.html" class="btn btn-dark">Ver Catálogo Completo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Por que escolher Guedes Picolés?</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card no-shadow reveal">
+            <div class="benefit-icon">🍧</div>
+            <h3>Sabores únicos</h3>
+            <p>Receitas artesanais com combinações deliciosas e inesquecíveis.</p>
+          </div>
+
+          <div class="benefit-card no-shadow reveal">
+            <div class="benefit-icon">🚚</div>
+            <h3>Entrega rápida</h3>
+            <p>Peça pelo WhatsApp e receba com praticidade.</p>
+          </div>
+
+          <div class="benefit-card no-shadow reveal">
+            <div class="benefit-icon">❤️</div>
+            <h3>Qualidade de verdade</h3>
+            <p>Ingredientes frescos e atendimento com carinho.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>O que nossos clientes dizem?</h2>
+          <p>Avaliações de quem já experimentou</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Melhor picolé da cidade! Sabores incríveis e atendimento impecável."</p>
+            <strong>— João Silva</strong>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Entrega rápida e picolés deliciosos! Recomendo a todos."</p>
+            <strong>— Maria Souza</strong>
+          </div>
+
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Ingredientes naturais e frescos. Adoro o sabor de morango!"</p>
+            <strong>— Pedro Santos</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-circle"></span>
+          <div class="logo-text">
+            <strong>GUEDES</strong>
+            <small>PICOLÉS</small>
+          </div>
+        </div>
+        <p>Os melhores sabores da cidade desde 2020</p>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <p>📞 (61) 99999-0000</p>
+        <p>🕒 Terça a Domingo, 11h–18h</p>
+        <p>📍 Buritis, Brasília - DF</p>
+      </div>
+
+      <div>
+        <h4>Redes Sociais</h4>
+        <a
+          class="social-link"
+          href="https://instagram.com/guedespicoles"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram da Guedes Picolés"
+        >
+          <span>📷</span> @guedespicoles
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-copy">
+      <p>© 2026 Guedes Picolés. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <aside class="cart-sidebar" id="cart" aria-label="Sacola de compras">
+    <div class="cart-header">
+      <h2>Sua Sacola</h2>
+      <button class="close-cart" type="button" onclick="toggleCart()" aria-label="Fechar sacola">✕</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <h3 id="cart-total">Total: R$ 0,00</h3>
+      <button class="btn btn-success btn-full" type="button" onclick="finalizar()">Finalizar Pedido</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+  <a
+    href="https://wa.me/5561999990000?text=Olá!%20Quero%20fazer%20um%20pedido."
+    class="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    💬
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
