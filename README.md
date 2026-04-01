@@ -13,10 +13,6 @@ O sistema funciona como um **site institucional com catálogo digital**, permiti
 - Melhorar a comunicação com os clientes  
 - Gerar oportunidades de vendas   
 
-🎨 Protótipo (Figma)
-📌 Acesse o protótipo do sistema:  
-👉 https://www.figma.com/proto/ume8MXPpt2yjRm0bnNJFQh/projetopi3?node-id=3-2&starting-point-node-id=3%3A2
-
 📂 Estrutura de Pastas
 
 📁 backend
@@ -40,6 +36,10 @@ O sistema funciona como um **site institucional com catálogo digital**, permiti
 📄 Documentação do Projeto
 📌 Documento completo do projeto (editável):  
  👉 https://docs.google.com/document/d/1Mnli4izP-K3M1xV9cCbEWp-lspjsNpE0/edit
+ 
+ 🎨 Protótipo (Figma)
+📌 Acesse o protótipo do sistema:  
+👉 https://www.figma.com/proto/ume8MXPpt2yjRm0bnNJFQh/projetopi3?node-id=3-2&starting-point-node-id=3%3A2
 
 🌐 Repositório do Projeto
 👉 https://github.com/infocbra/2025-1-noturno-pi3-g11-2026-1/
