@@ -49,331 +49,114 @@
   </header>
 
   <main id="conteudo">
-    <section class="page-hero">
-      <div class="container">
-        <h1>Cardápio Digital</h1>
-        <p>Confira nosso cardápio completo e escolha o melhor para o seu gosto</p>
+    <section class="page-hero page-hero-cardapio">
+      <div class="container page-hero-grid">
+        <div class="page-hero-copy">
+          <span class="hero-kicker hero-kicker-large hero-kicker-dynamic">Cardápio Digital</span>
+          <h1 class="title-cardapio-premium">Escolha sua felicidade</h1>
+          <p>Picolés artesanais e sorvetes premium em Brasília, com sabores especiais, atendimento rápido e um cardápio bonito para vender mais.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section light">
+    <section class="catalog-intro-strip">
       <div class="container">
-        <div class="filter-tabs reveal">
-          <button class="tab active" type="button" data-filter="todos">Todos</button>
-          <button class="tab" type="button" data-filter="natural">Natural</button>
-          <button class="tab" type="button" data-filter="premium">Premium</button>
+        <div class="catalog-intro-box reveal">
+          <div class="catalog-intro-item">
+            <strong>Pedido mínimo</strong>
+            <span>10 itens por pedido</span>
+          </div>
+          <div class="catalog-intro-item">
+            <strong>Preço atacado</strong>
+            <span>Ativado acima de 20 itens</span>
+          </div>
+          <div class="catalog-intro-item">
+            <strong>Checkout rápido</strong>
+            <span>Finalização direta com nossa equipe</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light catalog-section">
+      <div class="container">
+        <div class="section-title catalog-list-head reveal">
+          <h2>Todos os produtos</h2>
+          <p>Misture picolés artesanais e sorvetes premium na mesma sacola, filtre por categoria e pesquise pelo sabor.</p>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="filter-tabs">
+            <button class="tab active" type="button" data-filter="todos">Todos</button>
+            <button class="tab" type="button" data-filter="natural">Picolés naturais</button>
+            <button class="tab" type="button" data-filter="premium">Picolés premium</button>
+            <button class="tab" type="button" data-filter="sorvete">Sorvetes 2L</button>
+          </div>
+
+          <div class="search-box">
+            <label class="sr-only" for="productSearch">Pesquisar sabor</label>
+            <input type="search" id="productSearch" placeholder="Pesquisar sabor..." aria-label="Pesquisar sabor" />
+          </div>
         </div>
 
         <div class="products-grid" id="catalog-grid">
-          <div class="product-card reveal" data-category="premium">
-            <span class="badge">Novo</span>
-            <img src="img/amendoin.jpg" alt="Amendoim" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Amendoim</h3>
-              <p>Sabor tradicional e cremoso.</p>
-              <div class="product-bottom">
-                <strong>R$ 6,50</strong>
-                <button type="button" onclick="add('Amendoim', 6.5)">+ Pedir</button>
-              </div>
-            </div>
+          <div class="product-card reveal" data-category="premium" data-name="amendoim premium tradicional cremoso">
+            <span class="badge">Novo</span><img src="img/amendoin.jpg" alt="Amendoim" />
+            <div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Amendoim</h3><p>Sabor tradicional e cremoso.</p><div class="product-bottom"><strong>R$ 6,50</strong><button type="button" onclick="add('Amendoim', 6.5)">Adicionar à sacola</button></div></div>
           </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Natural</span>
-            <img src="img/jaca.png" alt="Jaca" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Jaca</h3>
-              <p>Sabor doce e marcante.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,00</strong>
-                <button type="button" onclick="add('Jaca', 4)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Natural</span>
-            <img src="img/kiwi.jpg" alt="Picolé de Kiwi" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Picolé de Kiwi</h3>
-              <p>Azedinho e doce na medida certa.</p>
-              <div class="product-bottom">
-                <strong>R$ 5,50</strong>
-                <button type="button" onclick="add('Picolé de Kiwi', 5.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Natural</span>
-            <img src="img/Abacaxi com Hortelã.png" alt="Abacaxi com Hortelã" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Abacaxi com Hortelã</h3>
-              <p>Cítrico, leve e refrescante.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,00</strong>
-                <button type="button" onclick="add('Abacaxi com Hortelã', 4)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Natural</span>
-            <img src="img/banana.png" alt="Banana" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Banana</h3>
-              <p>Feito com fruta de verdade.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,00</strong>
-                <button type="button" onclick="add('Banana', 4)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <span class="badge">Mais pedido</span>
-            <img src="img/morango-leite.jpg" alt="Morango ao Leite" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Morango ao Leite</h3>
-              <p>Clássico e muito cremoso.</p>
-              <div class="product-bottom">
-                <strong>R$ 6,50</strong>
-                <button type="button" onclick="add('Morango ao Leite', 6.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <img src="img/melancia com Hibisco.png" alt="Melancia com Hibisco" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Melancia com Hibisco</h3>
-              <p>Natural e refrescante.</p>
-              <div class="product-bottom">
-                <strong>R$ 5,50</strong>
-                <button type="button" onclick="add('Melancia com Hibisco', 5.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <span class="badge">Novo</span>
-            <img src="img/cafe.jpg" alt="Picolé de Café" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Picolé de Café</h3>
-              <p>Ideal para quem ama café.</p>
-              <div class="product-bottom">
-                <strong>R$ 5,00</strong>
-                <button type="button" onclick="add('Picolé de Café', 5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/mangaba.jpg" alt="Mangaba" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Mangaba</h3>
-              <p>Fruta típica do cerrado.</p>
-              <div class="product-bottom">
-                <strong>R$ 8,50</strong>
-                <button type="button" onclick="add('Mangaba', 8.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <img src="img/melancia.jpg" alt="Picolé de Melancia" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Picolé de Melancia</h3>
-              <p>Refrescante e leve.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,00</strong>
-                <button type="button" onclick="add('Picolé de Melancia', 4)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/abacate.jpg" alt="Picolé de Abacate" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Picolé de Abacate</h3>
-              <p>Muito cremoso.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,50</strong>
-                <button type="button" onclick="add('Picolé de Abacate', 4.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Novo</span>
-            <img src="img/manga.jpg" alt="Manga" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Manga</h3>
-              <p>Sabor tropical.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,50</strong>
-                <button type="button" onclick="add('Manga', 4.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/risolatte.png" alt="Risolatte" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Risolatte</h3>
-              <p>Arroz doce aromatizado.</p>
-              <div class="product-bottom">
-                <strong>R$ 6,00</strong>
-                <button type="button" onclick="add('Risolatte', 6)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <span class="badge">Novo</span>
-            <img src="img/rabanada.png" alt="Rabanada" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Rabanada</h3>
-              <p>Contém glúten.</p>
-              <div class="product-bottom">
-                <strong>R$ 6,00</strong>
-                <button type="button" onclick="add('Rabanada', 6)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="natural">
-            <span class="badge">Novo</span>
-            <img src="img/graviola.jpg" alt="Picolé de Graviola" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip natural">Natural</span></div>
-              <h3>Picolé de Graviola</h3>
-              <p>Sabor suave e refrescante.</p>
-              <div class="product-bottom">
-                <strong>R$ 5,50</strong>
-                <button type="button" onclick="add('Picolé de Graviola', 5.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/caramelo.png" alt="Caramelo" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Caramelo</h3>
-              <p>Cremoso e marcante.</p>
-              <div class="product-bottom">
-                <strong>R$ 7,50</strong>
-                <button type="button" onclick="add('Caramelo', 7.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/amora.png" alt="Creme de Amora" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Creme de Amora</h3>
-              <p>Contém leite.</p>
-              <div class="product-bottom">
-                <strong>R$ 7,00</strong>
-                <button type="button" onclick="add('Creme de Amora', 7)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/canela.png" alt="Canela" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Canela</h3>
-              <p>Aromático e especial.</p>
-              <div class="product-bottom">
-                <strong>R$ 4,50</strong>
-                <button type="button" onclick="add('Canela', 4.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/panetone.jpg" alt="Panetone" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Panetone</h3>
-              <p>Contém glúten.</p>
-              <div class="product-bottom">
-                <strong>R$ 7,50</strong>
-                <button type="button" onclick="add('Panetone', 7.5)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <img src="img/picole caipirinha.png" alt="Caipirinha" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Caipirinha</h3>
-              <p>Teor alcoólico 20%.</p>
-              <div class="product-bottom">
-                <strong>R$ 7,00</strong>
-                <button type="button" onclick="add('Caipirinha', 7)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="product-card reveal" data-category="premium">
-            <span class="badge">Especial</span>
-            <img src="img/pitaialemon.png" alt="Pitaya Lemon" />
-            <div class="product-info">
-              <div class="product-tags"><span class="product-chip premium">Premium</span></div>
-              <h3>Pitaya Lemon</h3>
-              <p>Pitaya com toque de limão.</p>
-              <div class="product-bottom">
-                <strong>Consulte</strong>
-                <button type="button" onclick="add('Pitaya Lemon', 0)">+ Pedir</button>
-              </div>
-            </div>
-          </div>
+          <div class="product-card reveal" data-category="natural" data-name="jaca fruta natural doce"><span class="badge">Natural</span><img src="img/jaca.png" alt="Jaca" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Jaca</h3><p>Sabor doce e marcante.</p><div class="product-bottom"><strong>R$ 4,00</strong><button type="button" onclick="add('Jaca', 4)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="kiwi picolé azedinho doce"><span class="badge">Natural</span><img src="img/kiwi.jpg" alt="Picolé de Kiwi" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Picolé de Kiwi</h3><p>Azedinho e doce na medida certa.</p><div class="product-bottom"><strong>R$ 5,50</strong><button type="button" onclick="add('Picolé de Kiwi', 5.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="abacaxi hortelã citrico refrescante"><span class="badge">Natural</span><img src="img/Abacaxi com Hortelã.png" alt="Abacaxi com Hortelã" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Abacaxi com Hortelã</h3><p>Cítrico, leve e refrescante.</p><div class="product-bottom"><strong>R$ 4,00</strong><button type="button" onclick="add('Abacaxi com Hortelã', 4)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="banana fruta natural"><span class="badge">Natural</span><img src="img/banana.png" alt="Banana" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Banana</h3><p>Feito com fruta de verdade.</p><div class="product-bottom"><strong>R$ 4,00</strong><button type="button" onclick="add('Banana', 4)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="morango leite classico cremoso"><span class="badge">Mais pedido</span><img src="img/morango-leite.jpg" alt="Morango ao Leite" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Morango ao Leite</h3><p>Clássico e muito cremoso.</p><div class="product-bottom"><strong>R$ 6,50</strong><button type="button" onclick="add('Morango ao Leite', 6.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="melancia hibisco natural refrescante"><img src="img/melancia com Hibisco.png" alt="Melancia com Hibisco" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Melancia com Hibisco</h3><p>Natural e refrescante.</p><div class="product-bottom"><strong>R$ 5,50</strong><button type="button" onclick="add('Melancia com Hibisco', 5.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="cafe premium gourmet"><span class="badge">Novo</span><img src="img/cafe.jpg" alt="Picolé de Café" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Picolé de Café</h3><p>Ideal para quem ama café.</p><div class="product-bottom"><strong>R$ 5,00</strong><button type="button" onclick="add('Picolé de Café', 5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="mangaba fruta cerrado premium"><img src="img/mangaba.jpg" alt="Mangaba" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Mangaba</h3><p>Fruta típica do cerrado.</p><div class="product-bottom"><strong>R$ 8,50</strong><button type="button" onclick="add('Mangaba', 8.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="melancia picole refrescante"><img src="img/melancia.jpg" alt="Picolé de Melancia" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Picolé de Melancia</h3><p>Refrescante e leve.</p><div class="product-bottom"><strong>R$ 4,00</strong><button type="button" onclick="add('Picolé de Melancia', 4)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="abacate cremoso premium"><img src="img/abacate.jpg" alt="Picolé de Abacate" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Picolé de Abacate</h3><p>Muito cremoso.</p><div class="product-bottom"><strong>R$ 4,50</strong><button type="button" onclick="add('Picolé de Abacate', 4.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="manga tropical natural"><span class="badge">Novo</span><img src="img/manga.jpg" alt="Manga" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Manga</h3><p>Sabor tropical.</p><div class="product-bottom"><strong>R$ 4,50</strong><button type="button" onclick="add('Manga', 4.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="risolatte arroz doce premium"><img src="img/risolatte.png" alt="Risolatte" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Risolatte</h3><p>Arroz doce aromatizado.</p><div class="product-bottom"><strong>R$ 6,00</strong><button type="button" onclick="add('Risolatte', 6)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="rabanada premium"><span class="badge">Novo</span><img src="img/rabanada.png" alt="Rabanada" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Rabanada</h3><p>Contém glúten.</p><div class="product-bottom"><strong>R$ 6,00</strong><button type="button" onclick="add('Rabanada', 6)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="natural" data-name="graviola natural suave refrescante"><span class="badge">Novo</span><img src="img/graviola.jpg" alt="Picolé de Graviola" /><div class="product-info"><div class="product-tags"><span class="product-chip natural">Natural</span></div><h3>Picolé de Graviola</h3><p>Sabor suave e refrescante.</p><div class="product-bottom"><strong>R$ 5,50</strong><button type="button" onclick="add('Picolé de Graviola', 5.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="caramelo premium cremoso"><img src="img/caramelo.png" alt="Caramelo" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Caramelo</h3><p>Cremoso e marcante.</p><div class="product-bottom"><strong>R$ 7,50</strong><button type="button" onclick="add('Caramelo', 7.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="creme amora premium"><img src="img/amora.png" alt="Creme de Amora" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Creme de Amora</h3><p>Contém leite.</p><div class="product-bottom"><strong>R$ 7,00</strong><button type="button" onclick="add('Creme de Amora', 7)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="canela aromatico especial"><img src="img/canela.png" alt="Canela" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Canela</h3><p>Aromático e especial.</p><div class="product-bottom"><strong>R$ 4,50</strong><button type="button" onclick="add('Canela', 4.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="panetone premium"><img src="img/panetone.jpg" alt="Panetone" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Panetone</h3><p>Contém glúten.</p><div class="product-bottom"><strong>R$ 7,50</strong><button type="button" onclick="add('Panetone', 7.5)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="caipirinha alcoólico premium"><img src="img/picole-caipirinha.png" alt="Caipirinha" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Caipirinha</h3><p>Teor alcoólico 20%.</p><div class="product-bottom"><strong>R$ 7,00</strong><button type="button" onclick="add('Caipirinha', 7)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="premium" data-name="pitaya lemon limão premium especial"><span class="badge">Especial</span><img src="img/pitaialemon.png" alt="Pitaya Lemon" /><div class="product-info"><div class="product-tags"><span class="product-chip premium">Premium</span></div><h3>Pitaya Lemon</h3><p>Pitaya com toque de limão.</p><div class="product-bottom"><strong>Consulte</strong><button type="button" onclick="add('Pitaya Lemon', 0)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="chocolate belga sorvete 2 litros premium"><span class="badge">Destaque</span><img src="img/chocolate-belga-2l.jpg" alt="Sorvete artesanal chocolate belga 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Chocolate Belga 2L</h3><p>Cremoso, intenso e perfeito para valorizar o catálogo.</p><div class="product-bottom"><strong>R$ 36,90</strong><button type="button" onclick="add('Chocolate Belga 2L', 36.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="ninho creme avelã nutella sorvete 2 litros premium"><span class="badge">Novo</span><img src="img/ninho-com-nutella-2l.jpg" alt="Sorvete artesanal ninho com creme de avelã 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Ninho com Creme de Avelã 2L</h3><p>Opção premium para destacar no cardápio.</p><div class="product-bottom"><strong>R$ 39,90</strong><button type="button" onclick="add('Ninho com Creme de Avelã 2L', 39.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="morango cremoso sorvete 2 litros"><img src="img/morango-cremoso-2l.jpg" alt="Sorvete artesanal morango cremoso 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Morango Cremoso 2L</h3><p>Visual atrativo e sabor popular.</p><div class="product-bottom"><strong>R$ 34,90</strong><button type="button" onclick="add('Morango Cremoso 2L', 34.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="açai acai sorvete 2 litros"><img src="img/acai-2l.jpg" alt="Sorvete artesanal açaí 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Açaí 2L</h3><p>Boa opção para diversificar a vitrine.</p><div class="product-bottom"><strong>R$ 32,90</strong><button type="button" onclick="add('Açaí 2L', 32.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="coco cremoso sorvete 2 litros"><img src="img/coco-cremoso-2l.jpg" alt="Sorvete artesanal coco cremoso 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Coco Cremoso 2L</h3><p>Textura leve e cremosa.</p><div class="product-bottom"><strong>R$ 33,90</strong><button type="button" onclick="add('Coco Cremoso 2L', 33.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="maracujá maracuja sorvete 2 litros"><img src="img/maracuja-2l.jpg" alt="Sorvete artesanal maracujá 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Maracujá 2L</h3><p>Sabor marcante e refrescante.</p><div class="product-bottom"><strong>R$ 33,90</strong><button type="button" onclick="add('Maracujá 2L', 33.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="creme passas sorvete 2 litros"><img src="img/creme-com-passas-2l.jpg" alt="Sorvete artesanal creme com passas 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Creme com Passas 2L</h3><p>Opção clássica para ampliar a linha.</p><div class="product-bottom"><strong>R$ 35,90</strong><button type="button" onclick="add('Creme com Passas 2L', 35.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="flocos sorvete 2 litros mais vendido"><span class="badge">Mais vendido</span><img src="img/flocos-2l.jpg" alt="Sorvete artesanal flocos 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Flocos 2L</h3><p>Versão cremosa com raspas de chocolate.</p><div class="product-bottom"><strong>R$ 34,90</strong><button type="button" onclick="add('Flocos 2L', 34.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="doce de leite sorvete 2 litros premium"><span class="badge">Premium</span><img src="img/doce-de-leite-2l.jpg" alt="Sorvete artesanal doce de leite 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Doce de Leite 2L</h3><p>Sabor intenso e cremoso.</p><div class="product-bottom"><strong>R$ 37,90</strong><button type="button" onclick="add('Doce de Leite 2L', 37.9)">Adicionar à sacola</button></div></div></div>
+          <div class="product-card reveal" data-category="sorvete" data-name="tapioca coco sorvete 2 litros especial"><span class="badge">Especial</span><img src="img/tapioca-com-coco-2l.jpg" alt="Sorvete artesanal tapioca com coco 2 litros" /><div class="product-info"><div class="product-tags"><span class="product-chip sorvete">Sorvete 2L</span></div><h3>Tapioca com Coco 2L</h3><p>Diferencial regional com identidade própria.</p><div class="product-bottom"><strong>R$ 38,90</strong><button type="button" onclick="add('Tapioca com Coco 2L', 38.9)">Adicionar à sacola</button></div></div></div>
         </div>
 
-        <div class="filter-empty" id="filterEmpty" hidden>
-          Nenhum produto encontrado nessa categoria.
-        </div>
+        <div class="filter-empty" id="filterEmpty" hidden>Nenhum produto encontrado com esse filtro ou busca.</div>
       </div>
     </section>
-
-    <section class="promo-section">
+<section class="promo-section">
       <div class="container">
         <div class="promo-box reveal">
           <h2>🔥 Promoções Especiais</h2>
 
           <div class="promo-item">
             <h4>Promoção da Semana</h4>
-            <p>Leve 3 picolés por R$ 10,00! Válido para sabores selecionados.</p>
+            <p>Monte seu pedido com mínimo de 10 itens e finalize direto no WhatsApp.</p>
           </div>
 
           <div class="promo-item">
             <h4>Entrega Grátis</h4>
-            <p>Em pedidos acima de R$ 30,00 na região de Brasília.</p>
+            <p>Para pedidos maiores, confirme a taxa de entrega pelo WhatsApp.</p>
           </div>
 
           <div class="promo-item">
             <h4>Combo Família</h4>
-            <p>10 picolés variados por R$ 35,00. Escolha seus sabores favoritos!</p>
+            <p>Atacado acima de 20 unidades com desconto automático na sacola.</p>
           </div>
         </div>
       </div>
@@ -395,9 +178,9 @@
 
       <div>
         <h4>Contato</h4>
-        <p>📞 (61) 99999-0000</p>
-        <p>🕒 Terça a Domingo, 11h–18h</p>
-        <p>📍 Buritis, Brasília - DF</p>
+        <p><img src="img/icons/phone.svg" alt="" class="inline-icon footer-icon" /> (61) 99999-0000</p>
+        <p><img src="img/icons/clock.svg" alt="" class="inline-icon footer-icon" /> Terça a Domingo, 11h–18h</p>
+        <p><img src="img/icons/location.svg" alt="" class="inline-icon footer-icon" /> Buritis, Brasília - DF</p>
       </div>
 
       <div>
@@ -409,7 +192,7 @@
           rel="noopener noreferrer"
           aria-label="Instagram da Guedes Picolés"
         >
-          <span>📷</span> @guedespicoles
+          <img src="img/icons/instagram.svg" alt="" class="inline-icon social-icon" /> @guedespicoles
         </a>
       </div>
     </div>
@@ -421,13 +204,14 @@
 
   <aside class="cart-sidebar" id="cart" aria-label="Sacola de compras">
     <div class="cart-header">
-      <h2>Sua Sacola</h2>
+      <div><h2>Sua Sacola</h2><p class="cart-count-text" id="cart-count-text">0 item(ns) na sacola</p></div>
       <button class="close-cart" type="button" onclick="toggleCart()" aria-label="Fechar sacola">✕</button>
     </div>
 
     <div id="cart-items" class="cart-items"></div>
 
     <div class="cart-footer">
+      <p class="cart-rule">Pedido mínimo de 10 itens. Atacado com desconto a partir de 20 unidades.</p>
       <h3 id="cart-total">Total: R$ 0,00</h3>
       <button class="btn btn-success btn-full" type="button" onclick="finalizar()">Finalizar Pedido</button>
     </div>
@@ -441,10 +225,11 @@
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Falar no WhatsApp"
-  >
-    💬
+>
+    <img src="img/icons/whatsapp.svg" alt="" class="floating-whatsapp-icon" />
   </a>
 
+  <script src="js/config.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>

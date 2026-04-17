@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo | Guedes Picolés</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-page">
+  <header class="admin-topbar">
+    <div class="container">
+      <div>
+        <h1>Painel Administrativo</h1>
+        <p>Bem-vindo, Guedes Picolés</p>
+      </div>
+      <div class="admin-topbar-actions">
+        <button class="admin-logout" id="logout-btn">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <div class="container">
+      <section class="admin-stats">
+        <article class="admin-stat">
+          <h3>Total de Produtos</h3>
+          <strong id="stat-total-produtos">0</strong>
+        </article>
+
+        <article class="admin-stat">
+          <h3>Em Estoque</h3>
+          <strong id="stat-em-estoque">0</strong>
+        </article>
+
+        <article class="admin-stat">
+          <h3>Fora de Estoque</h3>
+          <strong id="stat-fora-estoque">0</strong>
+        </article>
+
+        <article class="admin-stat">
+          <h3>Valor Total</h3>
+          <strong id="stat-valor-total">R$ 0,00</strong>
+        </article>
+      </section>
+
+      <section class="admin-card">
+        <div class="admin-card-header">
+          <h2>Gerenciar Produtos</h2>
+          <button class="admin-btn admin-btn-primary" id="novo-produto-btn">+ Adicionar Produto</button>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Imagem</th>
+                <th>Nome</th>
+                <th>Categoria</th>
+                <th>Preço</th>
+                <th>Estoque</th>
+                <th>Status</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="produtos-tbody">
+              <tr>
+                <td colspan="7" class="empty-state">Carregando produtos...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="admin-modal" id="produto-modal">
+    <div class="admin-modal-card">
+      <div class="admin-modal-header">
+        <h3 id="modal-title">Adicionar Produto</h3>
+        <button class="admin-close" id="fechar-modal" type="button">×</button>
+      </div>
+
+      <form id="produto-form" class="admin-form">
+        <input type="hidden" id="produto-id">
+
+        <label>
+          Nome do Produto *
+          <input type="text" id="produto-nome" placeholder="Ex.: Picolé de Morango" required>
+        </label>
+
+        <label>
+          Preço (R$) *
+          <input type="number" id="produto-preco" step="0.01" min="0" placeholder="0.00" required>
+        </label>
+
+        <label>
+          Categoria *
+          <select id="produto-categoria" required>
+            <option value="1">Picolés</option>
+            <option value="2">Sorvetes 2L</option>
+          </select>
+        </label>
+
+        <label>
+          Quantidade em Estoque *
+          <input type="number" id="produto-estoque" min="0" placeholder="0" required>
+        </label>
+
+        <label class="full">
+          URL da Imagem
+          <input type="url" id="produto-imagem" placeholder="https://... ou img/amendoin.jpg">
+        </label>
+
+        <div class="full preview-box">
+          <span class="admin-helper">Pré-visualização da imagem</span>
+          <img id="produto-preview" src="img/home-hero-1.jpg" alt="Prévia da imagem do produto">
+        </div>
+
+        <label class="full">
+          Descrição
+          <textarea id="produto-descricao" placeholder="Breve descrição do produto"></textarea>
+        </label>
+
+        <div class="switch-grid">
+          <div class="switch-row">
+            <input type="checkbox" id="produto-disponivel" checked>
+            <label for="produto-disponivel">Produto disponível para venda</label>
+          </div>
+
+          <div class="switch-row">
+            <input type="checkbox" id="produto-destaque">
+            <label for="produto-destaque">Mostrar como destaque</label>
+          </div>
+        </div>
+
+        <label>
+          Tipo do Produto
+          <select id="produto-tipo">
+            <option value="PICOLE">Picolé</option>
+            <option value="SORVETE_2L">Sorvete 2L</option>
+          </select>
+        </label>
+
+        <label>
+          Categoria visual
+          <select id="produto-categoria-visual">
+            <option value="natural">Natural</option>
+            <option value="premium">Premium</option>
+          </select>
+        </label>
+
+        <div class="admin-form-footer">
+          <button type="button" class="admin-btn admin-btn-secondary" id="cancelar-modal">Cancelar</button>
+          <button type="submit" class="admin-btn admin-btn-primary">Salvar Produto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <section class="admin-card">
+  <div class="admin-card-header">
+    <h2>Produtos mais procurados</h2>
+  </div>
+
+  <div id="ranking-produtos">
+    <p class="empty-state">Carregando ranking...</p>
+  </div>
+</section>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

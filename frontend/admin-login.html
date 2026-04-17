@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Administrativo | Guedes Picolés</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-login-page">
+  <main class="admin-login-card">
+    <div class="admin-login-icon">🔒</div>
+    <h1>Login Administrativo</h1>
+    <p>Acesse o painel de administração</p>
+
+    <form id="login-form" class="admin-login-form">
+      <label>
+        Email
+        <input type="email" id="email" placeholder="admin@example.com" required>
+      </label>
+
+      <label>
+        Senha
+        <input type="password" id="senha" placeholder="••••••••" required>
+      </label>
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <div id="login-error" class="admin-error"></div>
+    <small style="display:block;color:#667085;margin-top:14px;">Guedes Picolés - Painel Administrativo</small>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin-login.js"></script>
+</body>
+</html>
