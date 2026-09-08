@@ -1,52 +1,51 @@
+# Guedes Picolés
 
-🍦 Guedes Picolés
+Projeto acadêmico de um site institucional com catálogo digital para divulgação de produtos e realização de pedidos pelo WhatsApp.
 
-📌 Sobre o Projeto
-O **Guedes Picolés** é um sistema web desenvolvido como projeto acadêmico da disciplina de Projeto Integrador do Instituto Federal de Brasília (IFB).
-O objetivo do sistema é criar uma presença digital para a empresa, permitindo a divulgação de produtos, aumento da visibilidade e facilitação do contato com clientes.
-O sistema funciona como um **site institucional com catálogo digital**, permitindo que os usuários visualizem os produtos e realizem pedidos via WhatsApp.
+## Sobre o projeto
 
-🎯 Objetivo
-- Aumentar a visibilidade da empresa no ambiente digital  
-- Atrair novos clientes  
-- Facilitar o acesso às informações dos produtos  
-- Melhorar a comunicação com os clientes  
-- Gerar oportunidades de vendas   
+O sistema foi desenvolvido na disciplina de Projeto Integrador do Instituto Federal de Brasília (IFB). Seu objetivo é fortalecer a presença digital da empresa, facilitar o acesso ao catálogo e aproximar clientes da marca.
 
-📂 Estrutura de Pastas
+## Objetivos
 
-📁 backend
+- Ampliar a visibilidade da empresa no ambiente digital.
+- Apresentar produtos em um catálogo organizado.
+- Facilitar o contato e os pedidos pelo WhatsApp.
+- Criar oportunidades de venda.
+- Aplicar conhecimentos de desenvolvimento web em um projeto real.
 
-📁 diagramas
-├── caso-de-uso
-├── classes
-├── der
-└── modelo-fisico
+## Tecnologias
 
-📁 frontend
-├── index.html
-├── catalogo.html
-├── css/
-├── js/
-└── assets/
+- HTML5
+- CSS3
+- JavaScript
+- Java 17 e Spring Boot
+- MySQL
+- Figma
 
-📁 prototipos
-└── figma
+## Estrutura
 
-📄 Documentação do Projeto
-📌 Documento completo do projeto (editável):  
- 👉 https://docs.google.com/document/d/1Mnli4izP-K3M1xV9cCbEWp-lspjsNpE0/edit
- 
- 🎨 Protótipo (Figma)
-📌 Acesse o protótipo do sistema:  
-👉 https://www.figma.com/proto/ume8MXPpt2yjRm0bnNJFQh/projetopi3?node-id=3-2&starting-point-node-id=3%3A2
+```text
+├── Backend/       API e regras de negócio
+├── Database/      arquivos do banco de dados
+├── frontend/      site e catálogo
+├── diagramas/     casos de uso, classes e modelo de dados
+├── documentos/    documentação acadêmica
+└── prototipos/    materiais de prototipação
+```
 
-🌐 Repositório do Projeto
-👉 https://github.com/infocbra/2025-1-noturno-pi3-g11-2026-1/
+## Documentação e protótipo
 
-👨‍💻 Equipe
-Isaías Daniel da Silva, Erisson Barbosa Batista e Stélio Gama da Silva
+- [Documento do projeto](https://docs.google.com/document/d/1Mnli4izP-K3M1xV9cCbEWp-lspjsNpE0/edit)
+- [Protótipo no Figma](https://www.figma.com/proto/ume8MXPpt2yjRm0bnNJFQh/projetopi3?node-id=3-2&starting-point-node-id=3%3A2)
+- [Repositório acadêmico da equipe](https://github.com/infocbra/2025-1-noturno-pi3-g11-2026-1/)
 
-📌 Status do Projeto : em desenvolvimento
+## Equipe
 
+- Isaías Daniel da Silva
+- Erisson Barbosa Batista
+- Stélio Gama da Silva
 
+## Status
+
+Em desenvolvimento.
